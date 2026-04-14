@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+}
+
+.navbar h1 {
+  font-size: 28px;
+  color: #f472b6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f472b6;
+}
+
+.page {
+  padding: 40px;
+}
+
+.page h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #f9a8d4;
+}
+
+.saved-section {
+  margin-bottom: 50px;
+}
+
+.saved-section h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #fde68a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.movie-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+}
+
+.movie-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 16px;
+}
+
+.movie-info h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.movie-info p {
+  color: #d1d5db;
+  margin-bottom: 6px;
+}
+
+.movie-info span {
+  color: #f9a8d4;
+  font-weight: bold;
+}
+
+.movie-buttons,
+.remove-btn {
+  padding: 16px;
+}
+
+.movie-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.movie-buttons button,
+.remove-btn {
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-buttons button:first-child {
+  background: #f472b6;
+  color: white;
+}
+
+.movie-buttons button:last-child {
+  background: #60a5fa;
+  color: white;
+}
+
+.remove-btn {
+  width: calc(100% - 32px);
+  margin: 0 16px 16px;
+  background: #ef4444;
+  color: white;
+}
+
+.movie-buttons button:hover,
+.remove-btn:hover {
+  opacity: 0.85;
+}
+
+.empty-message {
+  color: #d1d5db;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 18px;
+  border-radius: 14px;
+}
